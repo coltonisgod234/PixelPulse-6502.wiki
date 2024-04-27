@@ -2,6 +2,7 @@
 # Means Immediate Value
 $ Means Address Value
 Neither Of The Above Means Implied (No Operand)
+Implied instructions require their operand to be 0x00 (hex 0)
 
 Instruction format is 2 bytes, where the first byte is the opcode and the second is the operand
 
