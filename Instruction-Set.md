@@ -1,4 +1,10 @@
 ```
+# Means Immediate Value
+$ Means Address Value
+Neither Of The Above Means Implied (No Operand)
+
+Instruction format is 2 bytes, where the first byte is the opcode and the second is the operand
+
     0x00 | NOP: Do Nothing
     0x01 | LDA #: Load accumulator with a value.
     0x02 | LDY #: Load Y register with a value.
