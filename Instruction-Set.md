@@ -1,0 +1,27 @@
+```
+    0x00 | NOP: Do Nothing
+    0x01 | LDA #: Load accumulator with a value.
+    0x02 | LDY #: Load Y register with a value.
+    0x03 | LDX #: Load X register with a value.
+    0x04 | STA $: Store accumulator value into memory.
+    0x05 | STY $: Store Y register value into memory.
+    0x06 | STX $: Store X register value into memory.
+    0x07 | ADD $: Add value from memory to accumulator.
+    0x08 | SUB $: Subtract value from memory from accumulator.
+    0x09 | AND $: Bitwise AND operation with accumulator and memory value.
+    0x0A | ORA $: Bitwise OR operation with accumulator and memory value.
+    0x0B | EOR $: Bitwise XOR operation with accumulator and memory value.
+    0x0C | CMP $: Compare accumulator with memory value.
+    0x0D | CPX $: Compare X register with memory value.
+    0X0E | CPY $: Compare Y register with memory value.
+    0x0F | BEQ $: Branch if equal (jump if equal flag is set).
+    0x10 | BNE $: Branch if not equal (jump is equal flag is not set).
+    0x11 | BPS $: Branch if positive (jump if sign flag is not set).
+    0x12 | BMI $: Branch if minus (jump if sign flag is set).
+    0x13 | JMP $: Unconditional jump to a memory address.
+    0x14 | RET: Return from subroutine.
+    0x15 | INT: Software interrupt to call BIOS functions.
+    0x16 | LDA $: Load accumulator with memory value.
+    0x17 | LDX $: Load X register with memory value.
+    0x18 | LDY $: Load Y register with memory value.
+```
