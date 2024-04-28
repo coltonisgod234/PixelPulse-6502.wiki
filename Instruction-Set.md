@@ -31,4 +31,6 @@ Instruction format is 2 bytes, where the first byte is the opcode and the second
     0x16 | LDA $: Load accumulator with memory value.
     0x17 | LDX $: Load X register with memory value.
     0x18 | LDY $: Load Y register with memory value.
+
+Notes about BPS and BMI: BPS and BMI *do not* jump if a number is positive or negative, the the CMP instruction will set the sign flag if the number is less than the value you are comparing to, otherwise it clears it
 ```
