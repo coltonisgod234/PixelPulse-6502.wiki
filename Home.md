@@ -1,4 +1,6 @@
-Welcome to the PixelPulse-6502 wiki!
+# Welcome to the PixelPulse-6502 wiki!
+
+## System Mappings
 
 For A System Instruction Set Read [This](instruction_set)
 
