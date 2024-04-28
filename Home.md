@@ -1,4 +1,4 @@
-# Welcome to the PixelPulse-6502 wiki!
+# Welcome to the PixelPulse 6502 wiki!
 
 ## System Mappings
 
