@@ -27,7 +27,7 @@ Instruction format is 2 bytes, where the first byte is the opcode and the second
     0x12 | BMI $: Branch if minus (jump if sign flag is set).
     0x13 | JMP $: Unconditional jump to a memory address.
     0x14 | RET: Return from subroutine.
-    0x15 | INT: Software interrupt to call BIOS functions.
+    0x15 | INT #: Software interrupt to call BIOS functions.
     0x16 | LDA $: Load accumulator with memory value.
     0x17 | LDX $: Load X register with memory value.
     0x18 | LDY $: Load Y register with memory value.
