@@ -4,8 +4,7 @@ $ Means Address Value
 Neither Of The Above Means Implied (No Operand)
 Implied instructions require their operand to be 0x00 (hex 0)
 
-Instruction format is 2 bytes, first is opcode, second is operand
-For instructions that reference memory (anything with a $ sign) it is 3 bytes, first is opcode and second and third are operands
+Instruction Format is 3 bytes, first is opcode and second and third are operands
 
     0x00 | NOP: Do Nothing
     0x01 | LDA #: Load accumulator with a value.
