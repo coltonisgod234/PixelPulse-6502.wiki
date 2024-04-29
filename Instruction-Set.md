@@ -4,7 +4,7 @@ $ Means Address Value
 Neither Of The Above Means Implied (No Operand)
 Implied instructions require their operand to be 0x00 (hex 0)
 
-Instruction Format is 3 bytes, first is opcode and second and third are operands
+Instruction Format is 3 bytes, first is opcode and second and third are operands (big endian)
 
     0x00 | NOP: Do Nothing
     0x01 | LDA #: Load accumulator with a value.
@@ -36,5 +36,5 @@ Instruction Format is 3 bytes, first is opcode and second and third are operands
 Notes about BPS and BMI: BPS and BMI *do not* jump if a number is positive or negative (see below);
   the CMP instruction will set the sign flag if the number is less than the value you are comparing to
 
-*JUMPS DO NOT SAVE PROGRAM COUNTER. 
+*JUMPS DO NOT SAVE PROGRAM COUNTER.*
 ```
