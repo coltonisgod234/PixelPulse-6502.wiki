@@ -26,12 +26,12 @@ Instruction Format is 3 bytes, first is opcode and second and third are operands
     0x11 | BPS $: Branch if positive (jump if sign flag is not set).
     0x12 | BMI $: Branch if minus (jump if sign flag is set).
     0x13 | JMP $: Unconditional jump to a memory address.
-    0x14 | SPC: Saves Program Counter At Address 0x1A20.
+    0x14 | RES: RESERVED
     0x15 | INT #: Software interrupt to call BIOS functions.
     0x16 | LDA $: Load accumulator with memory value.
     0x17 | LDX $: Load X register with memory value.
     0x18 | LDY $: Load Y register with memory value.
-    0x19 | LPC: Loads Program Counter From Address 0x1A20
+    0x19 | RES: RESERVED
     0x1A | SOX $: Stores To An Address With X As An Offset
     0x1B | SOY $: Stores To An Address With Y As An Offset
     0x1C | INX #: Increments X By Some Value
