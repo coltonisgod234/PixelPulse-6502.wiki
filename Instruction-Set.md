@@ -32,6 +32,8 @@ Instruction Format is 3 bytes, first is opcode and second and third are operands
     0x17 | LDX $: Load X register with memory value.
     0x18 | LDY $: Load Y register with memory value.
     0x19 | LPC: Loads Program Counter From Address 0x1A20
+    0x1A | SOX $: Stores To An Address With X As An Offset
+    0x1B | SOY $: Stores To An Address With Y As An Offset
 
 Notes about BPS and BMI: BPS and BMI *do not* jump if a number is positive or negative (see below);
   the CMP instruction will set the sign flag if the number is less than the value you are comparing to
