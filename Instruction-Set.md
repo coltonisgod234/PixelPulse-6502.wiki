@@ -19,8 +19,8 @@ Instruction Format is 3 bytes, first is opcode and second and third are operands
     0x0A | ORA $: Bitwise OR operation with accumulator and memory value.
     0x0B | EOR $: Bitwise XOR operation with accumulator and memory value.
     0x0C | CMP $: Compare accumulator with memory value.
-    0x0D | CPX $: Compare X register with memory value.
-    0X0E | CPY $: Compare Y register with memory value.
+    0x0D | CPX #: Compare X register with immediate value.
+    0X0E | CPY #: Compare Y register with immediate value.
     0x0F | BEQ $: Branch if equal (jump if equal flag is set).
     0x10 | BNE $: Branch if not equal (jump is equal flag is not set).
     0x11 | BPS $: Branch if positive (jump if sign flag is not set).
