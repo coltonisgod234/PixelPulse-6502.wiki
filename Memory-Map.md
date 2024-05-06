@@ -5,5 +5,5 @@
 0x3011: Player 1 controller state
 0x3011: Player 2 controller state
 0x3012 to 0x3022: Palette Info
-0x3023 to 0xFFFF: Working RAM
+0x3023 to 0x7FFF: Working RAM
 ```
