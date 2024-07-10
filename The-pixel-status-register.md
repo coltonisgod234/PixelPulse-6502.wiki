@@ -1,4 +1,4 @@
-_Not to be confused with the 65c02 status register_
+_Not to be confused with the 65c02 status register (P)_
 
 The pixel status register is a register implemented in the PixelPulse 6502 system.
 ```
