@@ -1,0 +1,12 @@
+_Not to be confused with the 65c02 status register_
+
+The pixel status register is a register implemented in the PixelPulse 6502 system.
+```
+Bit # 01234567  
+Usage R
+Type  O
+
+Legend:
+O: output (Telling peripherals)
+I: input (Telling CPU)
+```
