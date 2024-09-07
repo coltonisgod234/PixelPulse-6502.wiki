@@ -8,3 +8,4 @@ each channel plays a different, non-configurable, type of wave, each channel pla
 | Ch 2 | Sawtooth  | 0x08, 0x09, 0x0a, 0x0b   |
 | Ch 3 | Sine      | 0x0c, 0x0d, 0x0e, 0x0f   |
 
+The high nibble of each byte holds an index into a table of frequencies (`APU_PITCH_TALBE`) the low nibble holds an index into a table of volume levels (currently not implemented)
