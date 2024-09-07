@@ -12,4 +12,6 @@ $3013 to $3023: Palette Info
 
 $3024: Pixel Status register
 
-$3025 to 0x7FFF: Working RAM
+$3025 to $302f: Programmable interval timer
+
+$3030 to 0x7FFF: Working RAM
