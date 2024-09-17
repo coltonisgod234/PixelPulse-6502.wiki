@@ -14,11 +14,16 @@ The high nibble of each byte holds an index into a table of frequencies (`APU_PI
 
 
 NEW DESIGN (old one fucking sucks):
-| Ch # | Wave type   | Format |
-|------|-----------  |--------|
-| Ch 0 | Square      | pitch table
-| Ch 1 | Triangle    | pitch table
-| Ch 2 | Sine wave   | pitch table
-| Ch 3 | Snare Noise | write activated
-| Ch 4 | Click sound | write activated
-| Ch 5 | Beep sound  | pitch table
+| Ch # | Wave type      | Format |
+|------|----------------|--------|
+| Ch 0 | Square melody  | pitch table
+| Ch 1 | Triangle       | pitch table
+| Ch 2 | Sine wave      | pitch table
+| Ch 3 | Noise          | pitch table
+| Ch 4 | Click sound    | write activated
+| Ch 5 | res            | pitch table
+| Ch 6 | Square misc    | pitch table
+| Ch 7 | Triangle melody| pitch table
+| Ch 8 | Triangle misc  | pitch table
+| Ch 9 | configurable   | pitch table
+| 0x10 | configuration edit byte | RESERVED CURRENTLY |
