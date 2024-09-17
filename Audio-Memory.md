@@ -20,10 +20,10 @@ NEW DESIGN (old one fucking sucks):
 | Ch 1 | Triangle       | pitch table
 | Ch 2 | Sine wave      | pitch table
 | Ch 3 | Noise          | pitch table
-| Ch 4 | Click sound    | write activated
-| Ch 5 | res            | pitch table
+| Ch 4 | Reserved       | Reserved
+| Ch 5 | Pulse wave     | speed table
 | Ch 6 | Square misc    | pitch table
 | Ch 7 | Triangle melody| pitch table
 | Ch 8 | Triangle misc  | pitch table
-| Ch 9 | configurable   | pitch table
-| 0x10 | configuration edit byte | RESERVED CURRENTLY |
+| Ch 9 | Pulse wave #2  | pitch table
+| Ch 10| configuration byte| config
