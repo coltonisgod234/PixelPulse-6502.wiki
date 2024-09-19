@@ -14,4 +14,6 @@ $3024: Pixel Status register
 
 $3025 to $302f: Programmable interval timer
 
+$3030 to $303f: Disk I/O area
+
 $3030 to 0x7FFF: Working RAM
